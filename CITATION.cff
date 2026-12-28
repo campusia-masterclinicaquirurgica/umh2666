@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Si usas esta app, cítala así."
+title: "umh2666: Buenas prácticas clínicas"
+type: software
+authors:
+  - family-names: "Borrás Rocher"
+    given-names: "Fernando"
+    orcid: "https://orcid.org/0000-0002-5519-4573"
+  - family-names: "Alió del Barrio"
+    given-names: "Jorge Luis"
+    orcid: "https://orcid.org/0000-0003-2666-3366"
+url: "https://campusia-masterclinicaquirurgica.github.io/umh2666/"
+repository-code: "https://github.com/campusia-masterclinicaquirurgica/umh2666"
+license: MIT
+version: "0.9.0"
+date-released: "2026-12-27"
+keywords:
+  - "buena práctica clínica"
+  - "ensayos clínicos"
+  - "consentimiento informado"
+  - "ICH E6"
+  - "Universidad Miguel Hernández"

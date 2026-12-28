@@ -1,0 +1,57 @@
+{
+  "slug": "umh2666",
+  "name": "umh2666",
+  "tagline": "Buenas prácticas clínicas (UMH 2666)",
+  "description": "Ocho laboratorios de buena práctica clínica (principios de la ICH E6(R3), consentimiento informado, responsabilidades del investigador, el promotor y el comité, clasificación y plazos de los acontecimientos adversos, protocolo y modificaciones, documentos esenciales, ALCOA+ y verificación de datos fuente), un espacio para preparar el trabajo final y un test de práctica. Asignatura Buenas prácticas clínicas (UMH 2666), Máster Universitario en Investigación Clínica y Quirúrgica.",
+  "eyebrow": "UMH 2666 · Máster Universitario en Investigación Clínica y Quirúrgica",
+  "h1": "De la consulta *a un dato en el que se puede confiar*",
+  "lede": "Ocho laboratorios, tus casos clínicos y un test de práctica.",
+  "logo_icon": "target",
+  "ia": true,
+  "lang": "es",
+  "langs": [
+    "es",
+    "en",
+    "pt"
+  ],
+  "modules": [
+    "00-utils",
+    "10-persist",
+    "20-providers",
+    "30-verify",
+    "60-nav",
+    "65-i18n",
+    "70-report"
+  ],
+  "app_js": [
+    "curriculum.js",
+    "labs.js",
+    "nucleo.js",
+    "retos.js",
+    "app.js",
+    "sims.js",
+    "casos.js",
+    "inicio.js"
+  ],
+  "i18n": {
+    "en": {
+      "title": "umh2666 · Good clinical practice"
+    },
+    "pt": {
+      "title": "umh2666 · Boas práticas clínicas"
+    }
+  },
+  "authors": [
+    {
+      "name": "Fernando Borrás Rocher",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "orcid": "0000-0002-5519-4573"
+    },
+    {
+      "name": "Jorge Luis Alió del Barrio",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "orcid": "0000-0003-2666-3366"
+    }
+  ],
+  "version": "0.9.0"
+}
